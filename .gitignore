@@ -118,3 +118,4 @@ client/public/__manus__/
 # Dev screenshots and notes from the Manus build
 /*.png
 take_screenshots.py
+.wrangler/

@@ -1,7 +1,8 @@
 # valu-app.com
 
 The Valu landing site: a hub page (`/`) plus product pages for Valu Groceries (`/groceries/`) and
-Valu Finance (`/finance/`). Static React + Vite build, hosted on GitHub Pages at https://valu-app.com.
+Valu Finance (`/finance/`). Static React + Vite build, served by Cloudflare (Workers static assets) at https://valu-app.com,
+the same way as the Groceries and Finance apps.
 
 The apps themselves live elsewhere: https://groceries.valu-app.com and https://pwa.valu-app.com (Finance),
 both on Cloudflare.
@@ -17,8 +18,10 @@ pnpm build      # writes dist/ (plus groceries/, finance/ and 404.html via scrip
 
 ## Deploy
 
-Every push to `main` runs `.github/workflows/deploy.yml`, which builds and publishes `dist/` to GitHub Pages.
-`client/public/CNAME` keeps the custom domain `valu-app.com`.
+`wrangler.jsonc` defines the Cloudflare Worker `valu-website` (static files from `dist/`, custom domain `valu-app.com`).
+Connected to GitHub in Cloudflare (Workers Builds), every push to `main` builds with `pnpm run build` and deploys.
+Manual deploy from this folder: `pnpm run deploy` (needs `wrangler login`).
+Security headers live in `client/public/_headers`.
 
 ## Notes
 
