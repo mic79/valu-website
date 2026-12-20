@@ -340,7 +340,7 @@ export default function Home() {
       <footer className="site-footer">
         <div className="site-container footer-inner">
           <Logo />
-          <div className="footer-links"><a href="#product">Product</a><a href="#privacy">Privacy</a><a href={`${APP_URL}?demo#about`}>About</a><a href={`${APP_URL}?demo#faq`}>FAQ</a><a href="/">All Valu products</a></div>
+          <div className="footer-links"><a href="#product">Product</a><a href="#privacy">Privacy</a><a href={`${APP_URL}?demo#about`}>About</a><a href={`${APP_URL}?demo#faq`}>FAQ</a><a href="/">All Valu products</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms</a></div>
           <span className="footer-note">© {new Date().getFullYear()} Valu · Your lists, your Drive.</span>
         </div>
       </footer>

@@ -8,6 +8,7 @@ import { ThemeProvider } from "./contexts/ThemeContext";
 import ValuHome from "./pages/ValuHome";
 import Home from "./pages/Home";
 import FinanceHome from "./pages/FinanceHome";
+import { PrivacyPage, TermsPage } from "./pages/LegalPage";
 
 
 function Router() {
@@ -18,6 +19,10 @@ function Router() {
       <Route path={"/groceries/"} component={Home} />
       <Route path={"/finance"} component={FinanceHome} />
       <Route path={"/finance/"} component={FinanceHome} />
+      <Route path={"/privacy"} component={PrivacyPage} />
+      <Route path={"/privacy/"} component={PrivacyPage} />
+      <Route path={"/terms"} component={TermsPage} />
+      <Route path={"/terms/"} component={TermsPage} />
       {/* Final fallback route */}
       <Route component={NotFound} />
     </Switch>

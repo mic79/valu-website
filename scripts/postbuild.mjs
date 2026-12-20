@@ -23,6 +23,18 @@ const pages = [
       "Valu Finance brings accounts, income, expenses and balances into one calm view. Free, private, and kept in a Google Sheet in your own Drive.",
     ogTitle: "Valu Finance — A clearer picture of where you stand",
   },
+  {
+    route: "privacy",
+    title: "Privacy policy — Valu",
+    description: "How Valu Groceries and Valu Finance handle your information: your data stays in your own Google Drive, and Valu keeps no database of it.",
+    ogTitle: "Valu privacy policy",
+  },
+  {
+    route: "terms",
+    title: "Terms of use — Valu",
+    description: "The terms for using the Valu website and the free Valu Groceries and Valu Finance apps.",
+    ogTitle: "Valu terms of use",
+  },
 ];
 
 function replaceOnce(html, pattern, replacement, label) {
@@ -52,4 +64,4 @@ notFound = replaceOnce(notFound, /\s*<link rel="canonical" href="[^"]*" \/>/, ""
 notFound = notFound.replace("</title>", '</title>\n    <meta name="robots" content="noindex" />');
 fs.writeFileSync(path.join(dist, "404.html"), notFound);
 
-console.log("postbuild: wrote groceries/index.html, finance/index.html, 404.html");
+console.log(`postbuild: wrote ${pages.map((p) => p.route + "/index.html").join(", ")}, 404.html`);
