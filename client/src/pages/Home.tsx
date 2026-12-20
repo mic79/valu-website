@@ -179,7 +179,7 @@ export default function Home() {
         <section className="cross-product cross-product-finance">
           <div className="site-container cross-product-inner">
             <div><Eyebrow>Also from Valu</Eyebrow><h2>Want the same clarity for <span>your money?</span></h2><p>Valu Finance is the companion product for accounts, income, expenses, balances, and patterns over time.</p></div>
-            <a className="button button-outline" href="/finance">Explore Valu Finance <ArrowRight size={15} /></a>
+            <a className="button button-outline" href="/finance/">Explore Valu Finance <ArrowRight size={15} /></a>
           </div>
         </section>
 
@@ -233,7 +233,6 @@ export default function Home() {
                 title="Small inputs. Useful patterns."
                 body="Add what you need, record what you bought, and let history become useful context. Over time, everyday shopping data can help you plan, focus, and improve."
                 icon={<RotateCcw size={19} />}
-                reverse
                 accent="terracotta"
               >
                 <div className="visual-card visual-card-history">
@@ -250,6 +249,7 @@ export default function Home() {
                 title="A little more insight, when you want it."
                 body="Turn on nutrition per group to see calories, protein, carbs, and fat based on what you bought. It is an estimate to help you notice patterns—not a judgement of eating."
                 icon={<Sparkles size={19} />}
+                reverse
               >
                 <div className="visual-card visual-card-nutrition">
                   <div className="visual-card-label"><span>Nutrition</span><span>March</span></div>
@@ -269,7 +269,7 @@ export default function Home() {
             <div className="demo-section-copy reveal">
               <Eyebrow tone="light">Quick look</Eyebrow>
               <h2>Try the rhythm before you sign in.</h2>
-              <p>Explore a sample group with real grocery data. Add an item, switch stores, mark something bought, or tap through Home, History, and Nutrition. Nothing is saved.</p>
+              <p>Explore a sample group with realistic grocery data. Add an item, switch stores, mark something bought, or tap through Home, History, and Nutrition. Nothing is saved.</p>
               <div className="demo-steps"><span><b>01</b> Open the list</span><span><b>02</b> Tap around</span><span><b>03</b> Make it yours</span></div>
               <a className="button button-light button-large" href={APP_URL}>Open Valu Groceries <ArrowRight size={17} /></a>
             </div>
@@ -303,7 +303,7 @@ export default function Home() {
                 <div><Check size={16} /><span><strong>Share when you want to</strong><small>Share a Google Sheet with another shopper and use the same list together.</small></span></div>
                 <div><Check size={16} /><span><strong>Leave whenever you like</strong><small>Export, copy, or delete your spreadsheet. There is no lock-in.</small></span></div>
               </div>
-              <ArrowLink href={APP_URL} light>Read the app’s full privacy story</ArrowLink>
+              <ArrowLink href={`${APP_URL}?demo#about`} light>Read the privacy notes in the app</ArrowLink>
             </div>
             <div className="privacy-diagram reveal reveal-delay-2" aria-label="Your browser connects to your Google spreadsheet">
               <div className="diagram-node diagram-browser"><Globe2 size={22} /><span>Your browser</span><small>Valu Groceries</small></div>
@@ -316,7 +316,7 @@ export default function Home() {
 
         <section id="faq" className="faq-section section">
           <div className="site-container faq-inner">
-            <div className="faq-copy reveal"><Eyebrow>Good to know</Eyebrow><h2>Small app. Honest answers.</h2><p>Grocery shopping has enough surprises. The way your data works shouldn’t be one of them.</p><a className="button button-outline" href={`${APP_URL}#faq`}>Read the full FAQ <ArrowRight size={15} /></a></div>
+            <div className="faq-copy reveal"><Eyebrow>Good to know</Eyebrow><h2>Small app. Honest answers.</h2><p>Grocery shopping has enough surprises. The way your data works shouldn’t be one of them.</p><a className="button button-outline" href={`${APP_URL}?demo#faq`}>Read the full FAQ <ArrowRight size={15} /></a></div>
             <div className="faq-list reveal reveal-delay-1">
               <details open><summary>Do I need a Google account to try it? <ChevronDown size={17} /></summary><p>No. Quick look uses sample data in memory. Sign in only when you want your own lists.</p></details>
               <details><summary>Can I turn price tracking off? <ChevronDown size={17} /></summary><p>Yes. Price tracking is optional per group, so you can keep a clean list without totals or spending insights.</p></details>
@@ -340,7 +340,7 @@ export default function Home() {
       <footer className="site-footer">
         <div className="site-container footer-inner">
           <Logo />
-          <div className="footer-links"><a href="#product">Product</a><a href="#privacy">Privacy</a><a href={`${APP_URL}#about`}>About</a><a href={`${APP_URL}#faq`}>FAQ</a></div>
+          <div className="footer-links"><a href="#product">Product</a><a href="#privacy">Privacy</a><a href={`${APP_URL}?demo#about`}>About</a><a href={`${APP_URL}?demo#faq`}>FAQ</a><a href="/">All Valu products</a></div>
           <span className="footer-note">© {new Date().getFullYear()} Valu · Your lists, your Drive.</span>
         </div>
       </footer>

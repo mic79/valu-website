@@ -42,7 +42,7 @@ function Overview({ period, setPeriod, onActivity }: { period: string; setPeriod
 }
 
 function Transactions() {
-  return <div className="finance-demo-view finance-transactions"><div className="finance-list-heading"><span><strong>Recent activity</strong><small>December 2026</small></span><button aria-label="Add transaction"><Plus size={16} /></button></div><div className="finance-transaction-list">{transactions.map(([name, meta, value, kind]) => <div className="finance-transaction" key={name}><span className={`finance-transaction-icon ${kind}`}><Receipt size={14} /></span><span><strong>{name}</strong><small>{meta}</small></span><b className={kind}>{value}</b></div>)}</div><div className="finance-add-row"><span><Plus size={14} /> Add a transaction</span><small>Expense or income</small></div></div>;
+  return <div className="finance-demo-view finance-transactions"><div className="finance-list-heading"><span><strong>Recent activity</strong><small>This month</small></span><button aria-label="Add transaction"><Plus size={16} /></button></div><div className="finance-transaction-list">{transactions.map(([name, meta, value, kind]) => <div className="finance-transaction" key={name}><span className={`finance-transaction-icon ${kind}`}><Receipt size={14} /></span><span><strong>{name}</strong><small>{meta}</small></span><b className={kind}>{value}</b></div>)}</div><div className="finance-add-row"><span><Plus size={14} /> Add a transaction</span><small>Expense or income</small></div></div>;
 }
 
 function Accounts() {

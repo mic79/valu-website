@@ -1,6 +1,7 @@
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/NotFound";
+import { useEffect } from "react";
 import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
@@ -14,8 +15,9 @@ function Router() {
     <Switch>
       <Route path={"/"} component={ValuHome} />
       <Route path={"/groceries"} component={Home} />
+      <Route path={"/groceries/"} component={Home} />
       <Route path={"/finance"} component={FinanceHome} />
-      <Route path={"/404"} component={NotFound} />
+      <Route path={"/finance/"} component={FinanceHome} />
       {/* Final fallback route */}
       <Route component={NotFound} />
     </Switch>
@@ -27,7 +29,19 @@ function Router() {
 //   to keep consistent foreground/background color across components
 // - If you want to make theme switchable, pass `switchable` ThemeProvider and use `useTheme` hook
 
+// The pages are separate HTML files on GitHub Pages, so a link such as /groceries/#faq
+// does a full page load. Scroll to the section once the page has rendered.
+function useScrollToHashOnLoad() {
+  useEffect(() => {
+    const id = decodeURIComponent(window.location.hash.slice(1));
+    if (!id) return;
+    const timer = window.setTimeout(() => document.getElementById(id)?.scrollIntoView(), 60);
+    return () => window.clearTimeout(timer);
+  }, []);
+}
+
 function App() {
+  useScrollToHashOnLoad();
   return (
     <ErrorBoundary>
       <ThemeProvider

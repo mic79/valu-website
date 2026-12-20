@@ -2,21 +2,32 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <title>Valu — Make your data more useful</title>
-    <meta name="description" content="Valu makes everyday data more useful. Explore Valu Groceries and Valu Finance, with your data kept in your own Google Drive." />
+    <meta name="description" content="Valu makes everyday data more useful. Explore Valu Groceries and Valu Finance: free, private apps that keep your data in your own Google Drive." />
+    <link rel="canonical" href="https://valu-app.com/" />
+    <meta property="og:site_name" content="Valu" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://valu-app.com/" />
     <meta property="og:title" content="Valu — Make your data more useful" />
     <meta property="og:description" content="Explore Valu Groceries and Valu Finance: clearer tools, visible patterns, and data you own." />
-    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://valu-app.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Valu Groceries and Valu Finance previews next to the Valu orb" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#fcfbfa" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
   </head>
   <body>
+    <noscript><p style="padding:2rem;font-family:sans-serif">Valu needs JavaScript to show this page. Open <a href="https://groceries.valu-app.com/">Valu Groceries</a> or <a href="https://pwa.valu-app.com/">Valu Finance</a>.</p></noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
-    <script defer src="%VITE_ANALYTICS_ENDPOINT%/umami" data-website-id="%VITE_ANALYTICS_WEBSITE_ID"></script>
   </body>
 </html>
