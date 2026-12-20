@@ -6,7 +6,7 @@ import ValuWordmark from "@/components/ValuWordmark";
 import GroceriesDemo from "@/components/GroceriesDemo";
 import FinanceDemo from "@/components/FinanceDemo";
 
-const FINANCE_APP_URL = "https://pwa.valu-app.com/";
+const FINANCE_APP_URL = "https://finance.valu-app.com/";
 const GROCERIES_APP_URL = "https://groceries.valu-app.com/";
 
 function Logo() { return <a className="brand-lockup" href="#top" aria-label="Valu home"><ValuOrb size={30} className="brand-orb" /><span className="brand-wordmark"><ValuWordmark width={61} color="#4f4f4f" /></span></a>; }

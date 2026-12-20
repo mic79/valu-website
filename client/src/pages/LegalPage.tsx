@@ -49,7 +49,7 @@ export function PrivacyPage() {
     <Shell title="Privacy policy">
       <p>
         This policy explains how the Valu apps, <strong>Valu Groceries</strong> (groceries.valu-app.com) and{" "}
-        <strong>Valu Finance</strong> (pwa.valu-app.com), and this website (valu-app.com) handle your information.
+        <strong>Valu Finance</strong> (finance.valu-app.com), and this website (valu-app.com) handle your information.
         The short version: your data lives in spreadsheets in your own Google Drive, the apps run in your browser,
         and Valu has no database of your lists, transactions or balances.
       </p>

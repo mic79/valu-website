@@ -5,7 +5,7 @@ import ValuOrb from "@/components/ValuOrb";
 import ValuIntroVisual from "@/components/ValuIntroVisual";
 import ValuWordmark from "@/components/ValuWordmark";
 
-const FINANCE_APP_URL = "https://pwa.valu-app.com/";
+const FINANCE_APP_URL = "https://finance.valu-app.com/";
 
 function useReveal() {
   useEffect(() => {

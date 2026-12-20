@@ -4,7 +4,7 @@ The Valu landing site: a hub page (`/`) plus product pages for Valu Groceries (`
 Valu Finance (`/finance/`). Static React + Vite build, served by Cloudflare (Workers static assets) at https://valu-app.com,
 the same way as the Groceries and Finance apps.
 
-The apps themselves live elsewhere: https://groceries.valu-app.com and https://pwa.valu-app.com (Finance),
+The apps themselves live elsewhere: https://groceries.valu-app.com and https://finance.valu-app.com (Finance),
 both on Cloudflare.
 
 ## Develop
